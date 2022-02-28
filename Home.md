@@ -6,7 +6,7 @@
 
 Example:
 
-`motor_1 = MyMotor('A')`
+`motor_1 = MyMotor('A')` -- Make an object called motor_1 which must be plugged into port A
 
 
 ## Functions:
@@ -14,6 +14,7 @@ Example:
 ### `rotate_to(<angle>, <direction>, <speed>)`
 Rotate motor to point at a particular angle.  A _blocking_ function.
 
+Arguments:
 * degrees -- integer -- angle in degrees, measured clockwise from where the circles line up
 * direction -- integer -- default: 0 -- 0 makes take the shortest path, 1 means always rotate clockwise, -1 means always rotate counterclockwise
 * speed -- integer -- default: 30 -- how fast to go there, from 0 to 100.
@@ -25,7 +26,13 @@ Examples:
 ### `rotate(speed)`
 Start the motor rotating at the specified speed.  A _non-blocking_ function.
 
-* speed -- integer -- positive for clockwise, negative for counterclockwise, from -100 to 100.
+Arguemnts:
+* speed -- integer -- negative for counterclockwise, positive for clockwise, anything between -100 to 100.  0 is halfway between and so means stop.
+
+Examples:
+* `motor_1.rotate(25)` -- make the motor start rotating at a quarter speed clockwise
+* `motor_1.rotate(0)` -- make the motor stop spinning
+* `motor_1.rotate(-100)` -- make the motor start rotating at full speed countercockwise
 
 # Type: Timer
 
@@ -39,5 +46,12 @@ Example:
 
 ## Functions
 
-### wait_for_seconds(seconds):
+### wait_for_seconds(<seconds>):
 Don't do anything for the specified number of seconds.  A _blocking_ function.
+
+Arguments:
+seconds -- float -- number of seconds to not do anything
+
+Examples:
+* `timer.wait_for_seconds(5)`
+* `timer.wait_for_seconds(0.5)` -- because seconds is a float, we can also use decimals as arguments
