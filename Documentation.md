@@ -50,7 +50,7 @@ Example:
 Don't do anything for the specified number of seconds.  A _blocking_ function.
 
 Arguments:
-seconds -- float -- number of seconds to not do anything
+* seconds -- float -- number of seconds to not do anything
 
 Examples:
 * `timer.wait_for_seconds(5)`
