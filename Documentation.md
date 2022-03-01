@@ -16,11 +16,11 @@ Rotate motor to point at a particular angle.  A _blocking_ function.
 
 Arguments:
 * `degrees` -- integer -- angle in degrees, measured clockwise from where the circles line up
-* `direction` -- integer -- default: 0 -- 0 means take the shortest path, 1 means always rotate clockwise, -1 means always rotate counterclockwise
+* `direction` -- integer -- default: 0 -- 1 means always rotate clockwise, -1 means always rotate counterclockwise, 0 means go whichever way seems fastest
 * `speed` -- integer -- default: 30 -- how fast to go there, from 0 to 100.
 
 Examples:
-* `motor_1.rotate_to(90)`
+* `motor_1.rotate_to(90)` -- turn to 3 o'clock (taking the fastest direction at speed 30 -- because of defaults values!)
 * `motor_1.rotate_to(180, 1, 100)` -- turn around backward going clockwise and as fast as possible
 
 ### `rotate(speed)`
