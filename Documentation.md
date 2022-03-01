@@ -34,15 +34,15 @@ Examples:
 * `motor_1.rotate(0)` -- make the motor stop spinning
 * `motor_1.rotate(-100)` -- make the motor start rotating at full speed countercockwise
 
-# Type: Timer
+# Type: MyTimer
 
 ## Construction
 
-`<object name> = Timer()`
+`<object name> = MyTimer()`
 
 Example:
 
-`timer = Timer()` 
+`timer = MyTimer()` 
 
 ## Functions
 
