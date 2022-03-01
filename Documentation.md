@@ -15,9 +15,9 @@ Example:
 Rotate motor to point at a particular angle.  A _blocking_ function.
 
 Arguments:
-* degrees -- integer -- angle in degrees, measured clockwise from where the circles line up
-* direction -- integer -- default: 0 -- 0 makes take the shortest path, 1 means always rotate clockwise, -1 means always rotate counterclockwise
-* speed -- integer -- default: 30 -- how fast to go there, from 0 to 100.
+* `degrees` -- integer -- angle in degrees, measured clockwise from where the circles line up
+* `direction` -- integer -- default: 0 -- 0 makes take the shortest path, 1 means always rotate clockwise, -1 means always rotate counterclockwise
+* `speed` -- integer -- default: 30 -- how fast to go there, from 0 to 100.
 
 Examples:
 * `motor_1.rotate_to(90)`
@@ -50,7 +50,7 @@ Example:
 Don't do anything for the specified number of seconds.  A _blocking_ function.
 
 Arguments:
-* seconds -- float -- number of seconds to not do anything
+* `seconds` -- float -- number of seconds to not do anything
 
 Examples:
 * `timer.wait_for_seconds(5)`
