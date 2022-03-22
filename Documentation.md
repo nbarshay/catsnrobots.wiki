@@ -15,7 +15,7 @@ Example:
 Rotate motor to point at a particular angle.  A _blocking_ function.
 
 Arguments:
-* `degrees` -- integer -- angle in degrees, measured clockwise from where the circles line up
+* `angle` -- integer -- angle in degrees, measured clockwise from where the circles line up
 * `direction` -- integer -- default: 0 -- 1 means always rotate clockwise, -1 means always rotate counterclockwise, 0 means go whichever way seems fastest
 * `speed` -- integer -- default: 30 -- how fast to go there, from 0 to 100.
 
